@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox Demo Page</title>
+    <style>
+        * { box-sizing: border-box; } 
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 8; 
+            color: black;
+            background-color: black;
+            text-decoration: slateblue;
+
+    background-image: url(sailor-piece-0.webp); 
+    background-repeat: no-repeat;         
+    background-size: cover;               
+    background-attachment: fixed;         
+    background-position: center;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            border-bottom: 1px solid black;
+            
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: rgb(237, 0, 245);
+            text-decoration: none;
+              background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero {
+            min-height: 300px;
+            display: flex;
+            flex-direction: column; 
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 1px solid rgb(245, 7, 154);
+            padding: 24px;
+              background-color: rgba(206, 42, 221, );
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 16px;
+            padding: 24px;
+              background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .card {
+            flex: 1 1 220px;
+            border: 1px solid rgb(119, 0, 255);
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: rgba(101, 57, 105, 0.5);
+        }
+
+        .card-actions {
+            display: flex;
+            justify-content: flex-end; 
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        
+        @media (max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .menu {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <strong>Flexbox Class</strong>
+    <nav class="menu"> 
+        <a href="#">Home</a>
+        <a href="#">Lessons</a>
+        <a href="#">Activities</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Learn CSS Flexbox</h1>
+    <p>Arrange, align, and build responsive layouts.</p>
+</section>
+
+<section class="cards">
+    <article class="card">
+        <h2>MELEE</h2>
+        <p>Cosmic </p>
+        <div class="card-actions">
+            <button>Open</button>
+        </div>
+    </article>
+
+    <article class="card">
+        <h2>Sword </h2>
+        <p>Ice Queen</p>
+        <div class="card-actions">
+            <button>Open</button>
+        </div>
+    </article>
+
+    <article class="card">
+        <h2>Power</h2>
+        <p>Light</p>
+        <div class="card-actions">
+            <button>Open</button>
+        </div>
+    </article>
+</section>
+
+</body>
+</html>
